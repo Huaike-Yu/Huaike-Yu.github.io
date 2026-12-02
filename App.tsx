@@ -10,6 +10,7 @@ import Background from './components/Background';
 import YuCompanion from './components/YuCompanion';
 import YuSkinShowcase from './components/YuSkinShowcase';
 import YuSkinBackground from './components/YuSkinBackground';
+import SecurityDisclosures from './components/SecurityDisclosures';
 
 const STICKERS: StickerData[] = [
   { id: '1', emoji: '🌸', top: '13%', left: '4%', rotation: -10 },
@@ -143,6 +144,7 @@ const App: React.FC = () => {
                 <button onClick={copyEmail} aria-label="Copy email address" title="Copy email address" className="p-1 text-slate-500 dark:text-slate-400 hover:text-violet-600">⧉</button>
               </div>
               <a href={CV_URL} download="Huaike_Yu_CV.pdf" className="rounded-full px-5 py-3 bg-slate-800 dark:bg-slate-200 text-white dark:text-slate-900 text-sm font-bold hover:opacity-90">Download CV ↓</a>
+              <a href="#security" className="rounded-full px-5 py-3 bg-white/80 dark:bg-slate-800 border border-stone-200 dark:border-slate-700 text-sm font-bold hover:border-violet-400">Security disclosures ↗</a>
             </div>
             <p role="status" className="h-5 text-xs text-violet-700 dark:text-violet-300 mt-2">{copyStatus}</p>
           </motion.div>
@@ -151,6 +153,7 @@ const App: React.FC = () => {
         <YuSkinShowcase open={skinOpen} onClose={() => setSkinOpen(false)} />
 
         <main id="portfolio" className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 scroll-mt-24">
+          <SecurityDisclosures />
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-5">
             <div>
               <h2 className="text-2xl font-display font-bold">My Portfolio Board <span aria-hidden="true">✦</span></h2>

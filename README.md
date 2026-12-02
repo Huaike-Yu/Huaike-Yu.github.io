@@ -16,6 +16,15 @@ Email: `huaike.yu[at]unswalumni.com`
 
 The full publication list and experience are available on my [academic homepage](https://huaike-yu.github.io/).
 
+## Security disclosures
+
+CVE records credit **Huaike** as the reporter. Both records were published on **2026-11-30** by CNA **VulDB**; ratings checked **2026-12-02**.
+
+| CVE | Product & vulnerability | CVSS 3.1 | CVSS 4.0 | Report |
+| :-- | :-- | :-- | :-- | :-- |
+| [CVE-2026-138429](https://www.cve.org/CVERecord?id=CVE-2026-138429) | pgweb · Missing authentication | **7.3 High** | 6.9 Medium | [Disclosure](https://github.com/QiLiLab/pgweb-unauthenticated-sql-rce) |
+| [CVE-2026-138431](https://www.cve.org/CVERecord?id=CVE-2026-138431) | kodbox · Server-side request forgery (SSRF) | **5.3 Medium** | 6.9 Medium | [Disclosure](https://github.com/QiLiLab/kodbox-unauthenticated-ssrf) |
+
 ## Education
 
 - **University of New South Wales (UNSW)** — Master’s Degree in Simulation and Immersive Technologies (February 2024 – August 2025).
