@@ -11,7 +11,7 @@ const SecurityDisclosures: React.FC = () => (
       </div>
       <span className="rounded-full border border-violet-200 dark:border-violet-800 bg-white/80 dark:bg-slate-900/80 px-3 py-1.5 text-xs font-bold">{PROFILE.securityDisclosures.length} published CVEs</span>
     </div>
-    <div className="grid gap-5 md:grid-cols-2">
+    <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
       {PROFILE.securityDisclosures.map(disclosure => (
         <article key={disclosure.id} className="rounded-3xl border border-stone-200 dark:border-slate-700 bg-white/90 dark:bg-slate-900/90 backdrop-blur-sm p-6 shadow-sm">
           <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
@@ -26,6 +26,7 @@ const SecurityDisclosures: React.FC = () => (
             <span className="rounded-xl px-3 py-2 text-xs font-bold bg-stone-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200">CVSS 4.0 · {disclosure.cvss40.score.toFixed(1)} {disclosure.cvss40.severity}</span>
           </div>
           <p className="mt-4 text-xs text-slate-500 dark:text-slate-400">{disclosure.weaknesses.join(' · ')} · CNA ratings checked {disclosure.checked}</p>
+          {disclosure.fixedVersion && <p className="mt-3 text-sm font-semibold text-emerald-800 dark:text-emerald-300">Fixed in {disclosure.fixedVersion} · per CNA record</p>}
           <div className="flex flex-wrap gap-x-5 gap-y-2 mt-5 text-sm font-bold">
             <a href={disclosure.sourceUrl} target="_blank" rel="noopener noreferrer" className="text-violet-700 dark:text-violet-300 underline underline-offset-4">CVE source record ↗</a>
             <a href={disclosure.reportUrl} target="_blank" rel="noopener noreferrer" className="text-slate-700 dark:text-slate-200 underline underline-offset-4">Disclosure report ↗</a>

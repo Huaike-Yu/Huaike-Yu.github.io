@@ -18,12 +18,15 @@ The full publication list and experience are available on my [academic homepage]
 
 ## Security disclosures
 
-CVE records credit **Huaike** as the reporter. Both records were published on **2026-11-30** by CNA **VulDB**; ratings checked **2026-12-02**.
+CVE records credit **Huaike** as the reporter · CNA: **VulDB**. Publication dates and versioned ratings are shown for each record.
 
-| CVE | Product & vulnerability | CVSS 3.1 | CVSS 4.0 | Report |
-| :-- | :-- | :-- | :-- | :-- |
-| [CVE-2026-138429](https://www.cve.org/CVERecord?id=CVE-2026-138429) | pgweb · Missing authentication | **7.3 High** | 6.9 Medium | [Disclosure](https://github.com/QiLiLab/pgweb-unauthenticated-sql-rce) |
-| [CVE-2026-138431](https://www.cve.org/CVERecord?id=CVE-2026-138431) | kodbox · Server-side request forgery (SSRF) | **5.3 Medium** | 6.9 Medium | [Disclosure](https://github.com/QiLiLab/kodbox-unauthenticated-ssrf) |
+| CVE | Product & vulnerability | Published | CVSS 3.1 | CVSS 4.0 | Report |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [CVE-2026-144509](https://www.cve.org/CVERecord?id=CVE-2026-144509) | WPDM Premium Packages · Missing authorization · Fixed in **7.3.1** | 2026-12-04 | **5.3 Medium** | 6.9 Medium | [Disclosure](https://github.com/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation) |
+| [CVE-2026-138429](https://www.cve.org/CVERecord?id=CVE-2026-138429) | pgweb · Missing authentication | 2026-11-30 | **7.3 High** | 6.9 Medium | [Disclosure](https://github.com/QiLiLab/pgweb-unauthenticated-sql-rce) |
+| [CVE-2026-138431](https://www.cve.org/CVERecord?id=CVE-2026-138431) | kodbox · Server-side request forgery (SSRF) | 2026-11-30 | **5.3 Medium** | 6.9 Medium | [Disclosure](https://github.com/QiLiLab/kodbox-unauthenticated-ssrf) |
+
+The WPDM entry was checked against its [CNA source record](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/144xxx/CVE-2026-144509.json) and [VulDB VDB-449501](https://vuldb.com/vuln/449501) on **2026-12-07**.
 
 ## Education
 
