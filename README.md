@@ -8,8 +8,9 @@ Research guidance: **Qi Li**.
 [Academic homepage](https://huaike-yu.github.io/) · [CV](https://huaike-yu.github.io/assets/Huaike_Yu_CV.pdf)<br>
 Email: `huaike.yu[at]unswalumni.com`
 
-## Selected preprints
+## Selected publications & preprints
 
+- **IGAR: Latent Editing with Inversion Guidance for Invisible Image Watermark Removal under Quality Constraints** — **IEEE Signal Processing Letters, Accepted**, 2026.
 - [Where Does the Watermark Hide? Push-Pull Disentanglement for Invisible Watermark Removal](https://arxiv.org/abs/2609.31722) — Preprint, 2026.
 - [One Prompt Is Enough: Watermark Laundering Through Foundation Image Models](https://arxiv.org/abs/2609.01249) — Preprint, 2026.
 - [Style as Cover: Deep Image Steganography via Stylized Transmission](https://arxiv.org/abs/2609.22392) — Preprint, 2026.
